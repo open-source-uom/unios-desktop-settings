@@ -1,7 +1,7 @@
 # Maintainer: Apostolos Chalis <achalis@csd.auth.gr>
 # Builds from the local checkout: run makepkg from the repository root.
 pkgname=unios-desktop-settings
-pkgver=1.0.0
+pkgver=1.1.0
 pkgrel=11
 pkgdesc="UniOS desktop configuration, artwork, branding and welcome autostart for KDE Plasma"
 arch=('any')
