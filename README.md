@@ -12,11 +12,14 @@ More in the [docs](https://docs.unios-project.eu/unios-desktop-settings/).
 | `/etc/xdg/mimeapps.list` | Firefox as the default for web links |
 | `/etc/xdg/kded5rc`, `/etc/xdg/plasma-welcomerc` | keep the Plasma Welcome Center from starting |
 | `/etc/xdg/autostart/unios-plasma-setup.desktop` | runs the setup script when a user logs in to Plasma |
+| `/usr/lib/firefox/browser/defaults/preferences/unios.js` | our links as shortcuts on the Firefox new tab page |
 | `/usr/lib/unios/unios-plasma-setup.sh` | sets the UniOS wallpaper and launcher icon, on the first login only |
 | `/usr/share/wallpapers/UniOS*/` | the UniOS, UniOS Patterns and UniOS Dense Patterns wallpapers |
 | `/usr/share/pixmaps/unios.png`, `/usr/share/icons/hicolor/256x256/apps/` | the UniOS logo, also as `distributor-logo` |
 
 The files in `/etc/xdg` are only defaults, anything a user sets in their own `~/.config` wins. They're in the `backup` array, so if you edit them on a machine, upgrades leave your copy alone and put the new one next to it as `.pacnew`.
+
+The Firefox shortcuts are only defaults too, users can edit or remove them from the new tab page, and anyone who already pinned their own keeps those.
 
 The setup script leaves `~/.local/state/unios/plasma-setup.done` behind once Plasma has run it. Delete that file to run it again on the next login.
 

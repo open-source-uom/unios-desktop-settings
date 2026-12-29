@@ -2,7 +2,7 @@
 # Builds from the local checkout: run makepkg from the repository root.
 pkgname=unios-desktop-settings
 pkgver=1.1.0
-pkgrel=11
+pkgrel=12
 pkgdesc="UniOS desktop configuration, artwork, branding and welcome autostart for KDE Plasma"
 arch=('any')
 url="https://github.com/open-source-uom/unios-desktop-settings"
@@ -26,6 +26,8 @@ package() {
   done
   install -Dm644 files/etc/xdg/autostart/unios-plasma-setup.desktop \
     "$pkgdir/etc/xdg/autostart/unios-plasma-setup.desktop"
+  install -Dm644 files/usr/lib/firefox/browser/defaults/preferences/unios.js \
+    "$pkgdir/usr/lib/firefox/browser/defaults/preferences/unios.js"
   install -Dm755 files/usr/lib/unios/unios-plasma-setup.sh \
     "$pkgdir/usr/lib/unios/unios-plasma-setup.sh"
 
